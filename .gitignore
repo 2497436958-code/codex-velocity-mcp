@@ -1,0 +1,4 @@
+node_modules/
+benchmark*.json
+*.log
+.DS_Store
