@@ -13,6 +13,14 @@
     "node": ">=18"
   },
   "keywords": ["mcp", "codex", "developer-tools", "ripgrep", "context"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2497436958-code/codex-velocity-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/2497436958-code/codex-velocity-mcp/issues"
+  },
+  "homepage": "https://github.com/2497436958-code/codex-velocity-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
     "zod": "3.24.2"
